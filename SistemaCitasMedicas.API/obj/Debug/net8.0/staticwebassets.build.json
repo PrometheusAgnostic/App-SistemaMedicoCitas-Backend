@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "X6t5dLKmuNm43TU1sIKlfwjuc1xs3FQIOUCELKXNimM=",
+  "Source": "SistemaCitasMedicas.API",
+  "BasePath": "_content/SistemaCitasMedicas.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

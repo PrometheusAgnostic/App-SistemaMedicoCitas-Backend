@@ -1,0 +1,260 @@
+[
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorAutenticacion",
+    "Method": "AccesoRapido",
+    "RelativePath": "api/ControladorAutenticacion/acceso-rapido",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SistemaCitasMedicas.API.DTOs.AccesoRapidoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorAutenticacion",
+    "Method": "IniciarSesion",
+    "RelativePath": "api/ControladorAutenticacion/iniciar-sesion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "inicioSesionDto",
+        "Type": "SistemaCitasMedicas.API.DTOs.InicioSesionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorAutenticacion",
+    "Method": "Registrar",
+    "RelativePath": "api/ControladorAutenticacion/registrar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "registroDto",
+        "Type": "SistemaCitasMedicas.API.DTOs.RegistroDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorCitas",
+    "Method": "CrearCita",
+    "RelativePath": "api/ControladorCitas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SistemaCitasMedicas.API.DTOs.CrearCitaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorCitas",
+    "Method": "ObtenerCita",
+    "RelativePath": "api/ControladorCitas/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorCitas",
+    "Method": "ActualizarCita",
+    "RelativePath": "api/ControladorCitas/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "SistemaCitasMedicas.API.DTOs.ActualizarCitaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorCitas",
+    "Method": "EliminarCita",
+    "RelativePath": "api/ControladorCitas/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorCitas",
+    "Method": "ObtenerMisCitas",
+    "RelativePath": "api/ControladorCitas/mis-citas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorCitas",
+    "Method": "ObtenerCitasPorFecha",
+    "RelativePath": "api/ControladorCitas/por-fecha",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fecha",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorCitas",
+    "Method": "ObtenerCitasPorMedico",
+    "RelativePath": "api/ControladorCitas/por-medico/{medicoId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "medicoId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorMedicos",
+    "Method": "ObtenerMedicos",
+    "RelativePath": "api/ControladorMedicos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorMedicos",
+    "Method": "ObtenerMedico",
+    "RelativePath": "api/ControladorMedicos/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorMedicos",
+    "Method": "ActualizarDisponibilidad",
+    "RelativePath": "api/ControladorMedicos/{id}/disponibilidad",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "horariosDisponibles",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorMedicos",
+    "Method": "VerificarDisponibilidad",
+    "RelativePath": "api/ControladorMedicos/{id}/verificar-disponibilidad",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "fecha",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "hora",
+        "Type": "System.TimeSpan",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorPacientes",
+    "Method": "ObtenerPacientes",
+    "RelativePath": "api/ControladorPacientes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SistemaCitasMedicas.API.Controladores.ControladorPacientes",
+    "Method": "ObtenerPaciente",
+    "RelativePath": "api/ControladorPacientes/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
